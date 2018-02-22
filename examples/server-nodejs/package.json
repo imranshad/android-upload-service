@@ -4,7 +4,7 @@
   "description": "A simple node.js multipart form upload server",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node init && node index.js"
   },
   "keywords": [
     "android",
